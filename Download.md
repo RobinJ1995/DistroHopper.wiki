@@ -1,5 +1,1 @@
-To download this project you can click the clone or download button on the home page on gihub.
-
-It is also in the play store. Search "Distro hopper" and it will appear.
-
-Thank you for downloading.
+You can download the latest version of DistroHopper either from the Google Play Store, or you can download the APK file from the [released](https://github.com/RobinJ1995/DistroHopper/releases) page. Note that if you download and install DistroHopper via the provided APK file, you are responsible for manually keeping DistroHopper up-to-date on your device and will not automatically receive updates for it.
