@@ -1,1 +1,0 @@
-DistroHopper is a home screen replacement for Android that can resemble a number of different Linux desktops, including Ubuntu's Unity desktop, elementary OS's Pantheon desktop and the Gnome desktop.
